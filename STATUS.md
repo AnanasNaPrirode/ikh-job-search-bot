@@ -1,8 +1,8 @@
 # Radar status
 
-Generated 2026-11-30T20:41:55.922Z by `radar.mjs` — do not edit, it is overwritten every run.
+Generated 2026-12-01T13:17:28.611Z by `radar.mjs` — do not edit, it is overwritten every run.
 
-**RED** · 168/178 boards responding (94%) · 11653 postings → 24 matching titles → 1 above 40
+**RED** · 167/178 boards responding (94%) · 11533 postings → 22 matching titles → 0 above 40
 
 ## Down
 
@@ -12,6 +12,7 @@ Generated 2026-11-30T20:41:55.922Z by `radar.mjs` — do not edit, it is overwri
 | greenhouse | parloa | 404 | 0 |
 | greenhouse | deepmind | 404 | 0 |
 | ashby | browserbase | 404 | 0 |
+| ashby | cursor | 404 | 0 |
 | ashby | vivid | 404 | 0 |
 | lever | aircall | 404 | 0 |
 | personio | alasco | 404 | 0 |
@@ -49,23 +50,23 @@ board that should always have jobs.
 
 | ATS | Boards | Responding | Postings |
 |---|---|---|---|
-| greenhouse | 47 | 44 | 5685 |
-| ashby | 52 | 50 | 4191 |
+| greenhouse | 47 | 44 | 5672 |
+| ashby | 52 | 49 | 4088 |
 | personio | 10 | 8 | 392 |
 | arbeitnow | 1 | 1 | 300 |
-| lever | 6 | 5 | 226 |
-| teamtailor | 12 | 12 | 164 |
+| lever | 6 | 5 | 223 |
+| teamtailor | 12 | 12 | 163 |
 | getro | 8 | 8 | 160 |
-| recruitee | 6 | 6 | 105 |
+| recruitee | 6 | 6 | 104 |
 | remoteok | 1 | 1 | 100 |
 | jobicy | 1 | 1 | 100 |
-| workable | 5 | 5 | 70 |
-| amazon | 5 | 5 | 36 |
+| workable | 5 | 5 | 69 |
+| amazon | 5 | 5 | 37 |
 | workingnomads | 1 | 1 | 36 |
 | wwr | 1 | 1 | 25 |
 | himalayas | 1 | 1 | 20 |
 | smartrecruiters | 9 | 9 | 18 |
-| remotive | 1 | 1 | 15 |
+| remotive | 1 | 1 | 16 |
 | pinpoint | 4 | 4 | 10 |
 | pinpoint-rss | 4 | 4 | 0 |
 | bamboohr | 1 | 1 | 0 |
