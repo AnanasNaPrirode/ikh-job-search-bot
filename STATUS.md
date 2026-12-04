@@ -1,8 +1,8 @@
 # Radar status
 
-Generated 2026-12-04T10:05:05.605Z by `radar.mjs` — do not edit, it is overwritten every run.
+Generated 2026-12-04T20:09:24.247Z by `radar.mjs` — do not edit, it is overwritten every run.
 
-**RED** · 167/178 boards responding (94%) · 11500 postings → 19 matching titles → 0 above 40
+**RED** · 167/178 boards responding (94%) · 11486 postings → 19 matching titles → 0 above 40
 
 ## Down
 
@@ -48,18 +48,18 @@ board that should always have jobs.
 
 | ATS | Boards | Responding | Postings |
 |---|---|---|---|
-| greenhouse | 47 | 44 | 5668 |
-| ashby | 52 | 49 | 4062 |
-| personio | 10 | 8 | 392 |
+| greenhouse | 47 | 44 | 5671 |
+| ashby | 52 | 49 | 4057 |
+| personio | 10 | 8 | 394 |
 | arbeitnow | 1 | 1 | 300 |
-| lever | 6 | 5 | 227 |
-| teamtailor | 12 | 12 | 161 |
+| lever | 6 | 5 | 225 |
 | getro | 8 | 8 | 160 |
+| teamtailor | 12 | 12 | 157 |
 | remoteok | 1 | 1 | 100 |
 | jobicy | 1 | 1 | 100 |
-| recruitee | 6 | 6 | 98 |
-| workable | 5 | 5 | 69 |
-| workingnomads | 1 | 1 | 39 |
+| recruitee | 6 | 6 | 96 |
+| workable | 5 | 5 | 64 |
+| workingnomads | 1 | 1 | 38 |
 | amazon | 5 | 5 | 35 |
 | wwr | 1 | 1 | 25 |
 | himalayas | 1 | 1 | 20 |
