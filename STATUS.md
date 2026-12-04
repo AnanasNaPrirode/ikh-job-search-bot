@@ -1,8 +1,8 @@
 # Radar status
 
-Generated 2026-12-03T17:42:54.368Z by `radar.mjs` — do not edit, it is overwritten every run.
+Generated 2026-12-04T10:05:05.605Z by `radar.mjs` — do not edit, it is overwritten every run.
 
-**RED** · 167/178 boards responding (94%) · 11516 postings → 19 matching titles → 0 above 40
+**RED** · 167/178 boards responding (94%) · 11500 postings → 19 matching titles → 0 above 40
 
 ## Down
 
@@ -48,23 +48,23 @@ board that should always have jobs.
 
 | ATS | Boards | Responding | Postings |
 |---|---|---|---|
-| greenhouse | 47 | 44 | 5674 |
-| ashby | 52 | 49 | 4070 |
-| personio | 10 | 8 | 390 |
+| greenhouse | 47 | 44 | 5668 |
+| ashby | 52 | 49 | 4062 |
+| personio | 10 | 8 | 392 |
 | arbeitnow | 1 | 1 | 300 |
-| lever | 6 | 5 | 228 |
-| teamtailor | 12 | 12 | 164 |
+| lever | 6 | 5 | 227 |
+| teamtailor | 12 | 12 | 161 |
 | getro | 8 | 8 | 160 |
 | remoteok | 1 | 1 | 100 |
 | jobicy | 1 | 1 | 100 |
-| recruitee | 6 | 6 | 99 |
+| recruitee | 6 | 6 | 98 |
 | workable | 5 | 5 | 69 |
 | workingnomads | 1 | 1 | 39 |
 | amazon | 5 | 5 | 35 |
 | wwr | 1 | 1 | 25 |
 | himalayas | 1 | 1 | 20 |
 | smartrecruiters | 9 | 9 | 18 |
-| remotive | 1 | 1 | 15 |
+| remotive | 1 | 1 | 16 |
 | pinpoint | 4 | 4 | 10 |
 | pinpoint-rss | 4 | 4 | 0 |
 | bamboohr | 1 | 1 | 0 |
