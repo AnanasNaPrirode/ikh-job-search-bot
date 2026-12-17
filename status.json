@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T20:39:40.669Z",
+  "generatedAt": "2026-12-17T04:00:50.006Z",
   "dryRun": false,
   "totals": {
     "sources": 178,
     "ok": 165,
     "down": 13,
     "liveButEmpty": 13,
-    "postings": 11494,
+    "postings": 11489,
     "archTitled": 17,
     "aboveThreshold": 0,
     "threshold": 40
@@ -19,7 +19,7 @@
       "http": 200,
       "ok": true,
       "bytes": 235612,
-      "ms": 203,
+      "ms": 165,
       "postings": 17
     },
     {
@@ -28,8 +28,8 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 3665440,
-      "ms": 163,
+      "bytes": 3656929,
+      "ms": 124,
       "postings": 239
     },
     {
@@ -38,9 +38,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/elastic/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 6108077,
-      "ms": 198,
-      "postings": 314
+      "bytes": 6058473,
+      "ms": 167,
+      "postings": 310
     },
     {
       "kind": "greenhouse",
@@ -49,7 +49,7 @@
       "http": 200,
       "ok": true,
       "bytes": 648972,
-      "ms": 82,
+      "ms": 47,
       "postings": 78
     },
     {
@@ -59,7 +59,7 @@
       "http": 200,
       "ok": true,
       "bytes": 103135,
-      "ms": 57,
+      "ms": 30,
       "postings": 7
     },
     {
@@ -68,8 +68,8 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 10905060,
-      "ms": 388,
+      "bytes": 10907166,
+      "ms": 338,
       "postings": 720
     },
     {
@@ -78,9 +78,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 4935829,
-      "ms": 192,
-      "postings": 401
+      "bytes": 4925052,
+      "ms": 154,
+      "postings": 400
     },
     {
       "kind": "greenhouse",
@@ -88,9 +88,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 1495822,
-      "ms": 115,
-      "postings": 103
+      "bytes": 1533771,
+      "ms": 67,
+      "postings": 105
     },
     {
       "kind": "greenhouse",
@@ -98,9 +98,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 10000711,
-      "ms": 415,
-      "postings": 556
+      "bytes": 10022144,
+      "ms": 277,
+      "postings": 557
     },
     {
       "kind": "greenhouse",
@@ -108,9 +108,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 1787369,
-      "ms": 114,
-      "postings": 153
+      "bytes": 1798945,
+      "ms": 67,
+      "postings": 154
     },
     {
       "kind": "greenhouse",
@@ -119,7 +119,7 @@
       "http": 200,
       "ok": true,
       "bytes": 130923,
-      "ms": 67,
+      "ms": 32,
       "postings": 11
     },
     {
@@ -129,7 +129,7 @@
       "http": 200,
       "ok": true,
       "bytes": 549842,
-      "ms": 81,
+      "ms": 55,
       "postings": 46
     },
     {
@@ -139,7 +139,7 @@
       "http": 200,
       "ok": true,
       "bytes": 65169,
-      "ms": 65,
+      "ms": 35,
       "postings": 6
     },
     {
@@ -148,8 +148,8 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/mongodb/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 5173785,
-      "ms": 263,
+      "bytes": 5175648,
+      "ms": 151,
       "postings": 450
     },
     {
@@ -159,7 +159,7 @@
       "http": 200,
       "ok": true,
       "bytes": 107496,
-      "ms": 60,
+      "ms": 32,
       "postings": 9
     },
     {
@@ -169,7 +169,7 @@
       "http": 200,
       "ok": true,
       "bytes": 30,
-      "ms": 58,
+      "ms": 29,
       "postings": 0
     },
     {
@@ -179,7 +179,7 @@
       "http": 200,
       "ok": true,
       "bytes": 887606,
-      "ms": 88,
+      "ms": 53,
       "postings": 63
     },
     {
@@ -188,9 +188,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/wise/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 75450,
-      "ms": 66,
-      "postings": 16
+      "bytes": 79919,
+      "ms": 35,
+      "postings": 17
     },
     {
       "kind": "greenhouse",
@@ -198,9 +198,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/adyen/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 2228826,
-      "ms": 125,
-      "postings": 229
+      "bytes": 2216752,
+      "ms": 83,
+      "postings": 228
     },
     {
       "kind": "greenhouse",
@@ -209,7 +209,7 @@
       "http": 404,
       "ok": false,
       "bytes": 38,
-      "ms": 63,
+      "ms": 30,
       "postings": 0
     },
     {
@@ -218,9 +218,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/mixpanel/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 558397,
-      "ms": 69,
-      "postings": 38
+      "bytes": 502149,
+      "ms": 50,
+      "postings": 37
     },
     {
       "kind": "greenhouse",
@@ -229,7 +229,7 @@
       "http": 200,
       "ok": true,
       "bytes": 9556,
-      "ms": 62,
+      "ms": 31,
       "postings": 1
     },
     {
@@ -239,7 +239,7 @@
       "http": 200,
       "ok": true,
       "bytes": 3576677,
-      "ms": 153,
+      "ms": 150,
       "postings": 325
     },
     {
@@ -249,7 +249,7 @@
       "http": 200,
       "ok": true,
       "bytes": 240694,
-      "ms": 60,
+      "ms": 32,
       "postings": 24
     },
     {
@@ -259,7 +259,7 @@
       "http": 200,
       "ok": true,
       "bytes": 207894,
-      "ms": 68,
+      "ms": 36,
       "postings": 29
     },
     {
@@ -269,7 +269,7 @@
       "http": 200,
       "ok": true,
       "bytes": 103453,
-      "ms": 61,
+      "ms": 33,
       "postings": 6
     },
     {
@@ -279,7 +279,7 @@
       "http": 200,
       "ok": true,
       "bytes": 4365596,
-      "ms": 158,
+      "ms": 162,
       "postings": 248
     },
     {
@@ -289,7 +289,7 @@
       "http": 200,
       "ok": true,
       "bytes": 157340,
-      "ms": 61,
+      "ms": 40,
       "postings": 7
     },
     {
@@ -299,7 +299,7 @@
       "http": 404,
       "ok": false,
       "bytes": 38,
-      "ms": 53,
+      "ms": 27,
       "postings": 0
     },
     {
@@ -308,9 +308,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/gympass/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 1209890,
-      "ms": 90,
-      "postings": 75
+      "bytes": 1192349,
+      "ms": 61,
+      "postings": 74
     },
     {
       "kind": "greenhouse",
@@ -319,7 +319,7 @@
       "http": 200,
       "ok": true,
       "bytes": 389975,
-      "ms": 66,
+      "ms": 36,
       "postings": 26
     },
     {
@@ -329,7 +329,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1868875,
-      "ms": 106,
+      "ms": 75,
       "postings": 151
     },
     {
@@ -338,9 +338,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/grafanalabs/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 1765887,
-      "ms": 105,
-      "postings": 116
+      "bytes": 1828961,
+      "ms": 86,
+      "postings": 119
     },
     {
       "kind": "greenhouse",
@@ -349,7 +349,7 @@
       "http": 404,
       "ok": false,
       "bytes": 38,
-      "ms": 60,
+      "ms": 27,
       "postings": 0
     },
     {
@@ -359,7 +359,7 @@
       "http": 200,
       "ok": true,
       "bytes": 359037,
-      "ms": 69,
+      "ms": 39,
       "postings": 38
     },
     {
@@ -369,7 +369,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1371698,
-      "ms": 96,
+      "ms": 59,
       "postings": 142
     },
     {
@@ -379,7 +379,7 @@
       "http": 200,
       "ok": true,
       "bytes": 72061,
-      "ms": 73,
+      "ms": 33,
       "postings": 7
     },
     {
@@ -389,7 +389,7 @@
       "http": 200,
       "ok": true,
       "bytes": 914013,
-      "ms": 84,
+      "ms": 44,
       "postings": 55
     },
     {
@@ -399,7 +399,7 @@
       "http": 200,
       "ok": true,
       "bytes": 5515535,
-      "ms": 207,
+      "ms": 145,
       "postings": 324
     },
     {
@@ -409,7 +409,7 @@
       "http": 200,
       "ok": true,
       "bytes": 261568,
-      "ms": 68,
+      "ms": 37,
       "postings": 26
     },
     {
@@ -418,8 +418,8 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/orioninnovation/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 1027693,
-      "ms": 86,
+      "bytes": 1026994,
+      "ms": 68,
       "postings": 99
     },
     {
@@ -429,7 +429,7 @@
       "http": 200,
       "ok": true,
       "bytes": 143067,
-      "ms": 66,
+      "ms": 124,
       "postings": 10
     },
     {
@@ -439,7 +439,7 @@
       "http": 200,
       "ok": true,
       "bytes": 3992816,
-      "ms": 150,
+      "ms": 154,
       "postings": 267
     },
     {
@@ -449,7 +449,7 @@
       "http": 200,
       "ok": true,
       "bytes": 3716,
-      "ms": 62,
+      "ms": 30,
       "postings": 1
     },
     {
@@ -459,7 +459,7 @@
       "http": 200,
       "ok": true,
       "bytes": 422357,
-      "ms": 71,
+      "ms": 46,
       "postings": 51
     },
     {
@@ -469,7 +469,7 @@
       "http": 200,
       "ok": true,
       "bytes": 38078,
-      "ms": 64,
+      "ms": 31,
       "postings": 5
     },
     {
@@ -478,9 +478,9 @@
       "url": "https://boards-api.greenhouse.io/v1/boards/veeamsoftware/jobs?content=true",
       "http": 200,
       "ok": true,
-      "bytes": 4245312,
-      "ms": 159,
-      "postings": 215
+      "bytes": 4259957,
+      "ms": 114,
+      "postings": 216
     },
     {
       "kind": "ashby",
@@ -489,7 +489,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1822009,
-      "ms": 125,
+      "ms": 99,
       "postings": 76
     },
     {
@@ -499,7 +499,7 @@
       "http": 200,
       "ok": true,
       "bytes": 456182,
-      "ms": 32,
+      "ms": 22,
       "postings": 32
     },
     {
@@ -508,9 +508,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/ramp",
       "http": 200,
       "ok": true,
-      "bytes": 3134024,
-      "ms": 68,
-      "postings": 184
+      "bytes": 3148304,
+      "ms": 54,
+      "postings": 185
     },
     {
       "kind": "ashby",
@@ -518,9 +518,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/openai",
       "http": 200,
       "ok": true,
-      "bytes": 14893638,
-      "ms": 285,
-      "postings": 905
+      "bytes": 14782368,
+      "ms": 195,
+      "postings": 899
     },
     {
       "kind": "ashby",
@@ -528,9 +528,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/perplexity",
       "http": 200,
       "ok": true,
-      "bytes": 1298741,
-      "ms": 49,
-      "postings": 145
+      "bytes": 1307108,
+      "ms": 40,
+      "postings": 146
     },
     {
       "kind": "ashby",
@@ -538,9 +538,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/langchain",
       "http": 200,
       "ok": true,
-      "bytes": 1384965,
-      "ms": 60,
-      "postings": 105
+      "bytes": 1410372,
+      "ms": 38,
+      "postings": 107
     },
     {
       "kind": "ashby",
@@ -549,7 +549,7 @@
       "http": 200,
       "ok": true,
       "bytes": 506358,
-      "ms": 32,
+      "ms": 26,
       "postings": 34
     },
     {
@@ -559,7 +559,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1072470,
-      "ms": 43,
+      "ms": 35,
       "postings": 81
     },
     {
@@ -569,7 +569,7 @@
       "http": 200,
       "ok": true,
       "bytes": 213167,
-      "ms": 29,
+      "ms": 22,
       "postings": 11
     },
     {
@@ -579,7 +579,7 @@
       "http": 404,
       "ok": false,
       "bytes": 9,
-      "ms": 76,
+      "ms": 16,
       "postings": 0
     },
     {
@@ -588,8 +588,8 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/cohere",
       "http": 200,
       "ok": true,
-      "bytes": 2166808,
-      "ms": 89,
+      "bytes": 2162302,
+      "ms": 47,
       "postings": 127
     },
     {
@@ -599,7 +599,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1308033,
-      "ms": 47,
+      "ms": 36,
       "postings": 90
     },
     {
@@ -609,7 +609,7 @@
       "http": 200,
       "ok": true,
       "bytes": 721398,
-      "ms": 37,
+      "ms": 25,
       "postings": 50
     },
     {
@@ -618,8 +618,8 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/sierra",
       "http": 200,
       "ok": true,
-      "bytes": 3719963,
-      "ms": 101,
+      "bytes": 3727759,
+      "ms": 51,
       "postings": 199
     },
     {
@@ -628,9 +628,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/decagon",
       "http": 200,
       "ok": true,
-      "bytes": 1148751,
-      "ms": 43,
-      "postings": 88
+      "bytes": 1171429,
+      "ms": 35,
+      "postings": 90
     },
     {
       "kind": "ashby",
@@ -639,7 +639,7 @@
       "http": 200,
       "ok": true,
       "bytes": 660521,
-      "ms": 37,
+      "ms": 30,
       "postings": 41
     },
     {
@@ -649,7 +649,7 @@
       "http": 404,
       "ok": false,
       "bytes": 9,
-      "ms": 27,
+      "ms": 16,
       "postings": 0
     },
     {
@@ -658,8 +658,8 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/lovable",
       "http": 200,
       "ok": true,
-      "bytes": 915469,
-      "ms": 61,
+      "bytes": 922360,
+      "ms": 33,
       "postings": 79
     },
     {
@@ -668,9 +668,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/harvey",
       "http": 200,
       "ok": true,
-      "bytes": 4636266,
-      "ms": 90,
-      "postings": 337
+      "bytes": 4593973,
+      "ms": 75,
+      "postings": 334
     },
     {
       "kind": "ashby",
@@ -679,7 +679,7 @@
       "http": 200,
       "ok": true,
       "bytes": 918545,
-      "ms": 88,
+      "ms": 33,
       "postings": 59
     },
     {
@@ -689,7 +689,7 @@
       "http": 200,
       "ok": true,
       "bytes": 187058,
-      "ms": 79,
+      "ms": 23,
       "postings": 11
     },
     {
@@ -699,7 +699,7 @@
       "http": 200,
       "ok": true,
       "bytes": 106366,
-      "ms": 136,
+      "ms": 19,
       "postings": 8
     },
     {
@@ -709,7 +709,7 @@
       "http": 200,
       "ok": true,
       "bytes": 2291954,
-      "ms": 67,
+      "ms": 53,
       "postings": 129
     },
     {
@@ -719,7 +719,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1895453,
-      "ms": 81,
+      "ms": 47,
       "postings": 119
     },
     {
@@ -729,7 +729,7 @@
       "http": 200,
       "ok": true,
       "bytes": 6093818,
-      "ms": 141,
+      "ms": 78,
       "postings": 211
     },
     {
@@ -739,7 +739,7 @@
       "http": 200,
       "ok": true,
       "bytes": 190157,
-      "ms": 66,
+      "ms": 22,
       "postings": 15
     },
     {
@@ -749,7 +749,7 @@
       "http": 200,
       "ok": true,
       "bytes": 13594,
-      "ms": 21,
+      "ms": 18,
       "postings": 2
     },
     {
@@ -759,7 +759,7 @@
       "http": 200,
       "ok": true,
       "bytes": 650915,
-      "ms": 74,
+      "ms": 25,
       "postings": 65
     },
     {
@@ -768,8 +768,8 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/baseten",
       "http": 200,
       "ok": true,
-      "bytes": 1421145,
-      "ms": 90,
+      "bytes": 1420194,
+      "ms": 35,
       "postings": 110
     },
     {
@@ -779,7 +779,7 @@
       "http": 200,
       "ok": true,
       "bytes": 12957,
-      "ms": 87,
+      "ms": 17,
       "postings": 1
     },
     {
@@ -789,7 +789,7 @@
       "http": 200,
       "ok": true,
       "bytes": 28,
-      "ms": 87,
+      "ms": 16,
       "postings": 0
     },
     {
@@ -799,7 +799,7 @@
       "http": 200,
       "ok": true,
       "bytes": 331122,
-      "ms": 123,
+      "ms": 21,
       "postings": 42
     },
     {
@@ -809,7 +809,7 @@
       "http": 200,
       "ok": true,
       "bytes": 172691,
-      "ms": 150,
+      "ms": 22,
       "postings": 9
     },
     {
@@ -819,7 +819,7 @@
       "http": 200,
       "ok": true,
       "bytes": 98799,
-      "ms": 54,
+      "ms": 18,
       "postings": 6
     },
     {
@@ -829,7 +829,7 @@
       "http": 200,
       "ok": true,
       "bytes": 56023,
-      "ms": 20,
+      "ms": 17,
       "postings": 4
     },
     {
@@ -839,7 +839,7 @@
       "http": 200,
       "ok": true,
       "bytes": 184076,
-      "ms": 25,
+      "ms": 19,
       "postings": 16
     },
     {
@@ -848,9 +848,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/legora",
       "http": 200,
       "ok": true,
-      "bytes": 4674624,
-      "ms": 121,
-      "postings": 332
+      "bytes": 4634926,
+      "ms": 77,
+      "postings": 330
     },
     {
       "kind": "ashby",
@@ -859,7 +859,7 @@
       "http": 200,
       "ok": true,
       "bytes": 605481,
-      "ms": 87,
+      "ms": 23,
       "postings": 30
     },
     {
@@ -869,7 +869,7 @@
       "http": 200,
       "ok": true,
       "bytes": 233838,
-      "ms": 102,
+      "ms": 23,
       "postings": 24
     },
     {
@@ -879,7 +879,7 @@
       "http": 200,
       "ok": true,
       "bytes": 254454,
-      "ms": 71,
+      "ms": 20,
       "postings": 24
     },
     {
@@ -889,7 +889,7 @@
       "http": 200,
       "ok": true,
       "bytes": 752265,
-      "ms": 72,
+      "ms": 28,
       "postings": 34
     },
     {
@@ -899,7 +899,7 @@
       "http": 404,
       "ok": false,
       "bytes": 9,
-      "ms": 65,
+      "ms": 20,
       "postings": 0
     },
     {
@@ -909,7 +909,7 @@
       "http": 200,
       "ok": true,
       "bytes": 452804,
-      "ms": 74,
+      "ms": 22,
       "postings": 28
     },
     {
@@ -919,7 +919,7 @@
       "http": 200,
       "ok": true,
       "bytes": 18172,
-      "ms": 61,
+      "ms": 18,
       "postings": 2
     },
     {
@@ -929,7 +929,7 @@
       "http": 404,
       "ok": false,
       "bytes": 9,
-      "ms": 66,
+      "ms": 16,
       "postings": 0
     },
     {
@@ -938,9 +938,9 @@
       "url": "https://api.ashbyhq.com/posting-api/job-board/miro",
       "http": 200,
       "ok": true,
-      "bytes": 161823,
-      "ms": 24,
-      "postings": 11
+      "bytes": 150372,
+      "ms": 20,
+      "postings": 10
     },
     {
       "kind": "ashby",
@@ -949,7 +949,7 @@
       "http": 200,
       "ok": true,
       "bytes": 146852,
-      "ms": 69,
+      "ms": 18,
       "postings": 10
     },
     {
@@ -959,7 +959,7 @@
       "http": 200,
       "ok": true,
       "bytes": 569209,
-      "ms": 76,
+      "ms": 23,
       "postings": 34
     },
     {
@@ -969,7 +969,7 @@
       "http": 404,
       "ok": false,
       "bytes": 9,
-      "ms": 74,
+      "ms": 14,
       "postings": 0
     },
     {
@@ -979,7 +979,7 @@
       "http": 200,
       "ok": true,
       "bytes": 153523,
-      "ms": 66,
+      "ms": 20,
       "postings": 15
     },
     {
@@ -989,7 +989,7 @@
       "http": 200,
       "ok": true,
       "bytes": 31242,
-      "ms": 62,
+      "ms": 18,
       "postings": 4
     },
     {
@@ -999,7 +999,7 @@
       "http": 200,
       "ok": true,
       "bytes": 991112,
-      "ms": 46,
+      "ms": 35,
       "postings": 83
     },
     {
@@ -1009,7 +1009,7 @@
       "http": 200,
       "ok": true,
       "bytes": 129559,
-      "ms": 308,
+      "ms": 219,
       "postings": 5
     },
     {
@@ -1019,7 +1019,7 @@
       "http": 200,
       "ok": true,
       "bytes": 214388,
-      "ms": 295,
+      "ms": 261,
       "postings": 9
     },
     {
@@ -1029,7 +1029,7 @@
       "http": 200,
       "ok": true,
       "bytes": 553804,
-      "ms": 664,
+      "ms": 314,
       "postings": 20
     },
     {
@@ -1039,7 +1039,7 @@
       "http": 200,
       "ok": true,
       "bytes": 21811,
-      "ms": 240,
+      "ms": 166,
       "postings": 1
     },
     {
@@ -1049,7 +1049,7 @@
       "http": 200,
       "ok": true,
       "bytes": 816590,
-      "ms": 361,
+      "ms": 280,
       "postings": 41
     },
     {
@@ -1059,7 +1059,7 @@
       "http": 200,
       "ok": true,
       "bytes": 335107,
-      "ms": 331,
+      "ms": 276,
       "postings": 20
     },
     {
@@ -1069,7 +1069,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1878972,
-      "ms": 543,
+      "ms": 609,
       "postings": 120
     },
     {
@@ -1079,7 +1079,7 @@
       "http": 200,
       "ok": true,
       "bytes": 476324,
-      "ms": 351,
+      "ms": 98,
       "postings": 21
     },
     {
@@ -1089,7 +1089,7 @@
       "http": 404,
       "ok": false,
       "bytes": 41,
-      "ms": 61,
+      "ms": 100,
       "postings": 0
     },
     {
@@ -1099,7 +1099,7 @@
       "http": 200,
       "ok": true,
       "bytes": 195443,
-      "ms": 168,
+      "ms": 97,
       "postings": 12
     },
     {
@@ -1109,7 +1109,7 @@
       "http": 200,
       "ok": true,
       "bytes": 585479,
-      "ms": 1690,
+      "ms": 106,
       "postings": 47
     },
     {
@@ -1119,7 +1119,7 @@
       "http": 200,
       "ok": true,
       "bytes": 92516,
-      "ms": 70,
+      "ms": 123,
       "postings": 9
     },
     {
@@ -1129,7 +1129,7 @@
       "http": 200,
       "ok": true,
       "bytes": 4969,
-      "ms": 160,
+      "ms": 89,
       "postings": 7
     },
     {
@@ -1139,7 +1139,7 @@
       "http": 200,
       "ok": true,
       "bytes": 11260,
-      "ms": 96,
+      "ms": 43,
       "postings": 16
     },
     {
@@ -1149,7 +1149,7 @@
       "http": 200,
       "ok": true,
       "bytes": 14750,
-      "ms": 92,
+      "ms": 50,
       "postings": 21
     },
     {
@@ -1159,7 +1159,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1148,
-      "ms": 64,
+      "ms": 40,
       "postings": 1
     },
     {
@@ -1169,7 +1169,7 @@
       "http": 200,
       "ok": true,
       "bytes": 12855,
-      "ms": 94,
+      "ms": 82,
       "postings": 17
     },
     {
@@ -1179,7 +1179,7 @@
       "http": 200,
       "ok": true,
       "bytes": 148052,
-      "ms": 586,
+      "ms": 472,
       "postings": 10
     },
     {
@@ -1189,7 +1189,7 @@
       "http": 200,
       "ok": true,
       "bytes": 204962,
-      "ms": 481,
+      "ms": 496,
       "postings": 14
     },
     {
@@ -1199,7 +1199,7 @@
       "http": 200,
       "ok": true,
       "bytes": 44270,
-      "ms": 505,
+      "ms": 374,
       "postings": 2
     },
     {
@@ -1209,7 +1209,7 @@
       "http": 200,
       "ok": true,
       "bytes": 159314,
-      "ms": 587,
+      "ms": 426,
       "postings": 11
     },
     {
@@ -1219,7 +1219,7 @@
       "http": 200,
       "ok": true,
       "bytes": 279011,
-      "ms": 503,
+      "ms": 448,
       "postings": 21
     },
     {
@@ -1229,7 +1229,7 @@
       "http": 200,
       "ok": true,
       "bytes": 483401,
-      "ms": 4163,
+      "ms": 561,
       "postings": 32
     },
     {
@@ -1239,7 +1239,7 @@
       "http": 200,
       "ok": true,
       "bytes": 404045,
-      "ms": 827,
+      "ms": 637,
       "postings": 7
     },
     {
@@ -1249,7 +1249,7 @@
       "http": 200,
       "ok": true,
       "bytes": 11378,
-      "ms": 511,
+      "ms": 377,
       "postings": 1
     },
     {
@@ -1259,7 +1259,7 @@
       "http": 200,
       "ok": true,
       "bytes": 84666,
-      "ms": 472,
+      "ms": 457,
       "postings": 5
     },
     {
@@ -1269,7 +1269,7 @@
       "http": 200,
       "ok": true,
       "bytes": 245597,
-      "ms": 639,
+      "ms": 548,
       "postings": 15
     },
     {
@@ -1279,7 +1279,7 @@
       "http": 200,
       "ok": true,
       "bytes": 68539,
-      "ms": 572,
+      "ms": 359,
       "postings": 3
     },
     {
@@ -1289,7 +1289,7 @@
       "http": 200,
       "ok": true,
       "bytes": 652489,
-      "ms": 698,
+      "ms": 494,
       "postings": 35
     },
     {
@@ -1299,7 +1299,7 @@
       "http": 200,
       "ok": true,
       "bytes": 136771,
-      "ms": 267,
+      "ms": 255,
       "postings": 3
     },
     {
@@ -1309,7 +1309,7 @@
       "http": 404,
       "ok": false,
       "bytes": 2472,
-      "ms": 288,
+      "ms": 537,
       "postings": 0
     },
     {
@@ -1319,7 +1319,7 @@
       "http": 200,
       "ok": true,
       "bytes": 63281,
-      "ms": 137,
+      "ms": 290,
       "postings": 8
     },
     {
@@ -1329,7 +1329,7 @@
       "http": 200,
       "ok": true,
       "bytes": 43222,
-      "ms": 797,
+      "ms": 262,
       "postings": 2
     },
     {
@@ -1339,7 +1339,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1190,
-      "ms": 292,
+      "ms": 341,
       "postings": 1
     },
     {
@@ -1349,7 +1349,7 @@
       "http": 200,
       "ok": true,
       "bytes": 72,
-      "ms": 480,
+      "ms": 247,
       "postings": 0
     },
     {
@@ -1359,7 +1359,7 @@
       "http": 404,
       "ok": false,
       "bytes": 2472,
-      "ms": 66,
+      "ms": 542,
       "postings": 0
     },
     {
@@ -1369,7 +1369,7 @@
       "http": 200,
       "ok": true,
       "bytes": 4420691,
-      "ms": 219,
+      "ms": 291,
       "postings": 337
     },
     {
@@ -1379,7 +1379,7 @@
       "http": 200,
       "ok": true,
       "bytes": 315104,
-      "ms": 181,
+      "ms": 125,
       "postings": 11
     },
     {
@@ -1389,7 +1389,7 @@
       "http": 200,
       "ok": true,
       "bytes": 47625,
-      "ms": 123,
+      "ms": 233,
       "postings": 68
     },
     {
@@ -1399,7 +1399,7 @@
       "http": 200,
       "ok": true,
       "bytes": 31986,
-      "ms": 241,
+      "ms": 132,
       "postings": 20
     },
     {
@@ -1408,8 +1408,8 @@
       "url": "https://api.getro.com/api/v2/collections/36986/search/jobs",
       "http": 200,
       "ok": true,
-      "bytes": 27050,
-      "ms": 173,
+      "bytes": 27080,
+      "ms": 69,
       "postings": 20
     },
     {
@@ -1419,7 +1419,7 @@
       "http": 200,
       "ok": true,
       "bytes": 29868,
-      "ms": 98,
+      "ms": 85,
       "postings": 20
     },
     {
@@ -1429,7 +1429,7 @@
       "http": 200,
       "ok": true,
       "bytes": 30185,
-      "ms": 235,
+      "ms": 77,
       "postings": 20
     },
     {
@@ -1438,8 +1438,8 @@
       "url": "https://api.getro.com/api/v2/collections/3063/search/jobs",
       "http": 200,
       "ok": true,
-      "bytes": 27627,
-      "ms": 124,
+      "bytes": 29457,
+      "ms": 53,
       "postings": 20
     },
     {
@@ -1449,7 +1449,7 @@
       "http": 200,
       "ok": true,
       "bytes": 32849,
-      "ms": 170,
+      "ms": 74,
       "postings": 20
     },
     {
@@ -1459,7 +1459,7 @@
       "http": 200,
       "ok": true,
       "bytes": 30115,
-      "ms": 193,
+      "ms": 88,
       "postings": 20
     },
     {
@@ -1469,7 +1469,7 @@
       "http": 200,
       "ok": true,
       "bytes": 31760,
-      "ms": 195,
+      "ms": 68,
       "postings": 20
     },
     {
@@ -1479,7 +1479,7 @@
       "http": 200,
       "ok": true,
       "bytes": 40255,
-      "ms": 620,
+      "ms": 522,
       "postings": 5
     },
     {
@@ -1489,7 +1489,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1536,
-      "ms": 160,
+      "ms": 137,
       "postings": 0
     },
     {
@@ -1499,7 +1499,7 @@
       "http": 200,
       "ok": true,
       "bytes": 40235,
-      "ms": 708,
+      "ms": 621,
       "postings": 5
     },
     {
@@ -1509,7 +1509,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1613,
-      "ms": 162,
+      "ms": 166,
       "postings": 0
     },
     {
@@ -1519,7 +1519,7 @@
       "http": 200,
       "ok": true,
       "bytes": 11,
-      "ms": 450,
+      "ms": 457,
       "postings": 0
     },
     {
@@ -1529,7 +1529,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1918,
-      "ms": 173,
+      "ms": 154,
       "postings": 0
     },
     {
@@ -1539,7 +1539,7 @@
       "http": 200,
       "ok": true,
       "bytes": 11,
-      "ms": 494,
+      "ms": 396,
       "postings": 0
     },
     {
@@ -1549,7 +1549,7 @@
       "http": 200,
       "ok": true,
       "bytes": 1594,
-      "ms": 168,
+      "ms": 139,
       "postings": 0
     },
     {
@@ -1559,7 +1559,7 @@
       "http": 200,
       "ok": true,
       "bytes": 37,
-      "ms": 788,
+      "ms": 590,
       "postings": 0
     },
     {
@@ -1569,7 +1569,7 @@
       "http": 200,
       "ok": true,
       "bytes": 18414,
-      "ms": 269,
+      "ms": 258,
       "postings": 8
     },
     {
@@ -1579,7 +1579,7 @@
       "http": 200,
       "ok": true,
       "bytes": 16444,
-      "ms": 201,
+      "ms": 166,
       "postings": 7
     },
     {
@@ -1589,7 +1589,7 @@
       "http": 200,
       "ok": true,
       "bytes": 52,
-      "ms": 164,
+      "ms": 162,
       "postings": 0
     },
     {
@@ -1599,7 +1599,7 @@
       "http": 200,
       "ok": true,
       "bytes": 52,
-      "ms": 153,
+      "ms": 405,
       "postings": 0
     },
     {
@@ -1609,7 +1609,7 @@
       "http": 200,
       "ok": true,
       "bytes": 52,
-      "ms": 244,
+      "ms": 177,
       "postings": 0
     },
     {
@@ -1619,7 +1619,7 @@
       "http": 200,
       "ok": true,
       "bytes": 52,
-      "ms": 171,
+      "ms": 149,
       "postings": 0
     },
     {
@@ -1629,7 +1629,7 @@
       "http": 200,
       "ok": true,
       "bytes": 52,
-      "ms": 163,
+      "ms": 161,
       "postings": 0
     },
     {
@@ -1639,7 +1639,7 @@
       "http": 200,
       "ok": true,
       "bytes": 52,
-      "ms": 173,
+      "ms": 201,
       "postings": 0
     },
     {
@@ -1649,7 +1649,7 @@
       "http": 200,
       "ok": true,
       "bytes": 52,
-      "ms": 238,
+      "ms": 156,
       "postings": 0
     },
     {
@@ -1659,7 +1659,7 @@
       "http": 200,
       "ok": true,
       "bytes": 51761,
-      "ms": 362,
+      "ms": 382,
       "postings": 6
     },
     {
@@ -1668,8 +1668,8 @@
       "url": "https://www.amazon.jobs/en/search.json?base_query=technical%20program%20manager&normalized_country_code%5B%5D=GBR&sort=recent&result_limit=100",
       "http": 200,
       "ok": true,
-      "bytes": 111696,
-      "ms": 272,
+      "bytes": 111651,
+      "ms": 230,
       "postings": 12
     },
     {
@@ -1678,8 +1678,8 @@
       "url": "https://www.amazon.jobs/en/search.json?base_query=technical%20program%20manager&normalized_country_code%5B%5D=IRL&sort=recent&result_limit=100",
       "http": 200,
       "ok": true,
-      "bytes": 65039,
-      "ms": 259,
+      "bytes": 65021,
+      "ms": 239,
       "postings": 7
     },
     {
@@ -1688,8 +1688,8 @@
       "url": "https://www.amazon.jobs/en/search.json?base_query=technical%20program%20manager&normalized_country_code%5B%5D=DEU&sort=recent&result_limit=100",
       "http": 200,
       "ok": true,
-      "bytes": 51997,
-      "ms": 256,
+      "bytes": 51988,
+      "ms": 309,
       "postings": 5
     },
     {
@@ -1698,8 +1698,8 @@
       "url": "https://www.amazon.jobs/en/search.json?base_query=technical%20program%20manager&normalized_country_code%5B%5D=NLD&sort=recent&result_limit=100",
       "http": 200,
       "ok": true,
-      "bytes": 9641,
-      "ms": 240,
+      "bytes": 9632,
+      "ms": 174,
       "postings": 1
     },
     {
@@ -1708,8 +1708,8 @@
       "url": "https://remoteok.com/api",
       "http": 200,
       "ok": true,
-      "bytes": 854324,
-      "ms": 746,
+      "bytes": 847643,
+      "ms": 490,
       "postings": 100
     },
     {
@@ -1718,8 +1718,8 @@
       "url": "https://himalayas.app/jobs/api?limit=100",
       "http": 200,
       "ok": true,
-      "bytes": 140433,
-      "ms": 120,
+      "bytes": 144995,
+      "ms": 189,
       "postings": 20
     },
     {
@@ -1729,7 +1729,7 @@
       "http": 200,
       "ok": true,
       "bytes": 265127,
-      "ms": 105,
+      "ms": 90,
       "postings": 25
     },
     {
@@ -1739,7 +1739,7 @@
       "http": 200,
       "ok": true,
       "bytes": 242960,
-      "ms": 78,
+      "ms": 107,
       "postings": 12
     },
     {
@@ -1749,7 +1749,7 @@
       "http": 200,
       "ok": true,
       "bytes": 839422,
-      "ms": 402,
+      "ms": 85,
       "postings": 100
     },
     {
@@ -1759,7 +1759,7 @@
       "http": 200,
       "ok": true,
       "bytes": 218807,
-      "ms": 280,
+      "ms": 148,
       "postings": 42
     },
     {
@@ -1768,8 +1768,8 @@
       "url": "https://www.arbeitnow.com/api/job-board-api",
       "http": 200,
       "ok": true,
-      "bytes": 2395168,
-      "ms": 217,
+      "bytes": 2164589,
+      "ms": 135,
       "postings": 300
     },
     {
@@ -1778,8 +1778,8 @@
       "url": "https://www.themuse.com/api/public/jobs?category=Software%20Engineering&page=1",
       "http": 403,
       "ok": false,
-      "bytes": 5517,
-      "ms": 75,
+      "bytes": 5508,
+      "ms": 72,
       "postings": 0
     },
     {
@@ -1789,7 +1789,7 @@
       "http": 404,
       "ok": false,
       "bytes": 23245,
-      "ms": 159,
+      "ms": 105,
       "postings": 0
     }
   ]
