@@ -1,8 +1,8 @@
 # Radar status
 
-Generated 2026-12-21T11:25:27.610Z by `radar.mjs` — do not edit, it is overwritten every run.
+Generated 2026-12-21T20:39:41.336Z by `radar.mjs` — do not edit, it is overwritten every run.
 
-**RED** · 165/178 boards responding (93%) · 11357 postings → 17 matching titles → 2 above 40
+**RED** · 165/178 boards responding (93%) · 11346 postings → 18 matching titles → 1 above 40
 
 ## Down
 
@@ -34,7 +34,6 @@ board that should always have jobs.
 | ashby | langfuse | 200 | 0 |
 | recruitee | intento | 200 | 0 |
 | teamtailor | doconomy | 200 | 0 |
-| personio | celus | 200 | 0 |
 | pinpoint | quantexa | 200 | 0 |
 | pinpoint | marshmallow | 200 | 0 |
 | bamboohr | FINBOURNE | 200 | 0 |
@@ -50,22 +49,22 @@ board that should always have jobs.
 
 | ATS | Boards | Responding | Postings |
 |---|---|---|---|
-| greenhouse | 47 | 44 | 5640 |
-| ashby | 52 | 47 | 3961 |
+| greenhouse | 47 | 44 | 5633 |
+| ashby | 52 | 47 | 3951 |
 | personio | 10 | 8 | 431 |
 | arbeitnow | 1 | 1 | 300 |
-| lever | 6 | 5 | 208 |
+| lever | 6 | 5 | 206 |
 | getro | 8 | 8 | 160 |
-| teamtailor | 12 | 12 | 144 |
+| teamtailor | 12 | 12 | 147 |
 | jobicy | 1 | 1 | 100 |
 | remoteok | 1 | 1 | 99 |
-| recruitee | 6 | 6 | 95 |
+| recruitee | 6 | 6 | 97 |
 | workable | 5 | 5 | 66 |
-| workingnomads | 1 | 1 | 38 |
-| amazon | 5 | 5 | 31 |
+| workingnomads | 1 | 1 | 39 |
+| amazon | 5 | 5 | 32 |
 | wwr | 1 | 1 | 25 |
 | himalayas | 1 | 1 | 20 |
-| smartrecruiters | 9 | 9 | 16 |
+| smartrecruiters | 9 | 9 | 17 |
 | remotive | 1 | 1 | 13 |
 | pinpoint | 4 | 4 | 10 |
 | pinpoint-rss | 4 | 4 | 0 |
