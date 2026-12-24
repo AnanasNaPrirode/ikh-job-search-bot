@@ -1,8 +1,8 @@
 # Radar status
 
-Generated 2026-12-23T21:00:50.663Z by `radar.mjs` — do not edit, it is overwritten every run.
+Generated 2026-12-24T04:17:44.109Z by `radar.mjs` — do not edit, it is overwritten every run.
 
-**RED** · 165/178 boards responding (93%) · 11296 postings → 16 matching titles → 2 above 40
+**RED** · 165/178 boards responding (93%) · 11300 postings → 13 matching titles → 0 above 40
 
 ## Down
 
@@ -50,7 +50,7 @@ board that should always have jobs.
 | ATS | Boards | Responding | Postings |
 |---|---|---|---|
 | greenhouse | 47 | 44 | 5599 |
-| ashby | 52 | 47 | 3916 |
+| ashby | 52 | 47 | 3920 |
 | personio | 10 | 8 | 439 |
 | arbeitnow | 1 | 1 | 300 |
 | lever | 6 | 5 | 206 |
