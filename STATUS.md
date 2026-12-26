@@ -1,8 +1,8 @@
 # Radar status
 
-Generated 2026-12-26T03:57:42.364Z by `radar.mjs` — do not edit, it is overwritten every run.
+Generated 2026-12-26T10:48:04.005Z by `radar.mjs` — do not edit, it is overwritten every run.
 
-**RED** · 165/178 boards responding (93%) · 11287 postings → 12 matching titles → 0 above 40
+**RED** · 165/178 boards responding (93%) · 11286 postings → 12 matching titles → 0 above 40
 
 ## Down
 
@@ -66,7 +66,7 @@ board that should always have jobs.
 | wwr | 1 | 1 | 25 |
 | himalayas | 1 | 1 | 20 |
 | smartrecruiters | 9 | 9 | 18 |
-| remotive | 1 | 1 | 12 |
+| remotive | 1 | 1 | 11 |
 | pinpoint | 4 | 4 | 10 |
 | pinpoint-rss | 4 | 4 | 0 |
 | bamboohr | 1 | 1 | 0 |
