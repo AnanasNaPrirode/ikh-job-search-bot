@@ -1,8 +1,8 @@
 # Radar status
 
-Generated 2026-12-27T03:39:08.440Z by `radar.mjs` — do not edit, it is overwritten every run.
+Generated 2026-12-27T10:52:45.871Z by `radar.mjs` — do not edit, it is overwritten every run.
 
-**RED** · 165/178 boards responding (93%) · 11284 postings → 13 matching titles → 0 above 40
+**RED** · 165/178 boards responding (93%) · 11283 postings → 13 matching titles → 0 above 40
 
 ## Down
 
@@ -62,7 +62,7 @@ board that should always have jobs.
 | recruitee | 6 | 6 | 94 |
 | workable | 5 | 5 | 67 |
 | amazon | 5 | 5 | 37 |
-| workingnomads | 1 | 1 | 36 |
+| workingnomads | 1 | 1 | 35 |
 | wwr | 1 | 1 | 25 |
 | himalayas | 1 | 1 | 20 |
 | smartrecruiters | 9 | 9 | 18 |
