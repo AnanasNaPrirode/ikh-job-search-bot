@@ -1,8 +1,8 @@
 # Radar status
 
-Generated 2026-12-28T04:01:09.832Z by `radar.mjs` — do not edit, it is overwritten every run.
+Generated 2026-12-28T12:54:49.272Z by `radar.mjs` — do not edit, it is overwritten every run.
 
-**RED** · 165/178 boards responding (93%) · 11279 postings → 12 matching titles → 0 above 40
+**RED** · 165/178 boards responding (93%) · 11272 postings → 13 matching titles → 0 above 40
 
 ## Down
 
@@ -50,13 +50,13 @@ board that should always have jobs.
 
 | ATS | Boards | Responding | Postings |
 |---|---|---|---|
-| greenhouse | 47 | 44 | 5595 |
-| ashby | 52 | 47 | 3901 |
-| personio | 10 | 8 | 442 |
+| greenhouse | 47 | 44 | 5593 |
+| ashby | 52 | 47 | 3900 |
+| personio | 10 | 8 | 441 |
 | arbeitnow | 1 | 1 | 300 |
-| lever | 6 | 5 | 208 |
+| lever | 6 | 5 | 207 |
 | getro | 8 | 8 | 160 |
-| teamtailor | 12 | 12 | 157 |
+| teamtailor | 12 | 12 | 156 |
 | remoteok | 1 | 1 | 100 |
 | jobicy | 1 | 1 | 100 |
 | recruitee | 6 | 6 | 94 |
@@ -66,8 +66,8 @@ board that should always have jobs.
 | wwr | 1 | 1 | 25 |
 | himalayas | 1 | 1 | 20 |
 | smartrecruiters | 9 | 9 | 18 |
-| remotive | 1 | 1 | 11 |
 | pinpoint | 4 | 4 | 10 |
+| remotive | 1 | 1 | 10 |
 | pinpoint-rss | 4 | 4 | 0 |
 | bamboohr | 1 | 1 | 0 |
 | themuse | 2 | 0 | 0 |
