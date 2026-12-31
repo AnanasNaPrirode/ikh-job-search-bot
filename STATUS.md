@@ -1,8 +1,8 @@
 # Radar status
 
-Generated 2026-12-31T00:47:14.302Z by `radar.mjs` — do not edit, it is overwritten every run.
+Generated 2026-12-31T11:48:21.984Z by `radar.mjs` — do not edit, it is overwritten every run.
 
-**RED** · 165/178 boards responding (93%) · 11218 postings → 12 matching titles → 0 above 40
+**RED** · 164/178 boards responding (92%) · 11218 postings → 12 matching titles → 0 above 40
 
 ## Down
 
@@ -13,6 +13,7 @@ Generated 2026-12-31T00:47:14.302Z by `radar.mjs` — do not edit, it is overwri
 | greenhouse | deepmind | 404 | 0 |
 | ashby | browserbase | 404 | 0 |
 | ashby | cursor | 404 | 0 |
+| ashby | langfuse | 404 | 0 |
 | ashby | choco | 404 | 0 |
 | ashby | vivid | 404 | 0 |
 | ashby | volka | 404 | 0 |
@@ -31,7 +32,6 @@ board that should always have jobs.
 | ATS | Board | HTTP | Postings |
 |---|---|---|---|
 | greenhouse | remotecom | 200 | 0 |
-| ashby | langfuse | 200 | 0 |
 | ashby | miro | 200 | 0 |
 | recruitee | intento | 200 | 0 |
 | teamtailor | doconomy | 200 | 0 |
@@ -50,9 +50,9 @@ board that should always have jobs.
 
 | ATS | Boards | Responding | Postings |
 |---|---|---|---|
-| greenhouse | 47 | 44 | 5544 |
-| ashby | 52 | 47 | 3897 |
-| personio | 10 | 8 | 444 |
+| greenhouse | 47 | 44 | 5547 |
+| ashby | 52 | 46 | 3896 |
+| personio | 10 | 8 | 443 |
 | arbeitnow | 1 | 1 | 300 |
 | lever | 6 | 5 | 207 |
 | getro | 8 | 8 | 160 |
@@ -67,7 +67,7 @@ board that should always have jobs.
 | himalayas | 1 | 1 | 20 |
 | smartrecruiters | 9 | 9 | 18 |
 | pinpoint | 4 | 4 | 10 |
-| remotive | 1 | 1 | 10 |
+| remotive | 1 | 1 | 9 |
 | pinpoint-rss | 4 | 4 | 0 |
 | bamboohr | 1 | 1 | 0 |
 | themuse | 2 | 0 | 0 |
